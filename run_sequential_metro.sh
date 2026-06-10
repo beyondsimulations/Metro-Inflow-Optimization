@@ -135,7 +135,7 @@ if [ "$RUN_MODE" = "unbound" ]; then
 
     for time_period in "${TIME_PERIODS[@]}"; do
         IFS=',' read -r start_time end_time <<< "$time_period"
-        ((run_count++))
+        run_count=$((run_count + 1))
 
         echo "=========================================="
         echo "UNBOUND Experiment $run_count / $total_runs"
@@ -160,7 +160,7 @@ else
         IFS=',' read -r start_time end_time <<< "$time_period"
 
         for minutes in "${MINUTES_VALUES[@]}"; do
-            ((run_count++))
+            run_count=$((run_count + 1))
 
             echo "=========================================="
             echo "BOUND Experiment $run_count / $total_runs"

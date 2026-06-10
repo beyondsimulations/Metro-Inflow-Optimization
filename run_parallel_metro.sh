@@ -194,7 +194,7 @@ show_status() {
         session_name="${SESSION_BASE}_period$((time_index + 1))"
         if session_exists "$session_name"; then
             echo "[OK] $session_name - RUNNING (${#MINUTES_VALUES[@]} windows)"
-            ((running_sessions++))
+            running_sessions=$((running_sessions + 1))
         else
             echo "[--] $session_name - NOT RUNNING"
         fi
