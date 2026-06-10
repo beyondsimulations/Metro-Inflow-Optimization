@@ -23,7 +23,7 @@ max_enter = [1000]                  # c_o^max: maximum entries per minute per st
 scaling_factors = [1.0, 1.2, 1.4]   # demand scaling (baseline, +20%, +40%)
 past_periods = [4]                  # s̄: number of past periods to consider
 kind_opt = ["linweight"]            # optimization objective type
-kind_queue = ["shift_periods"]      # queue handling method
+kind_queue = ["lag_periods"]        # queue handling method (aligned with Doha / published eq.)
 
 minutes_in_period = [60]            # m: optimization period lengths (must be divisible by interval_minutes)
 
