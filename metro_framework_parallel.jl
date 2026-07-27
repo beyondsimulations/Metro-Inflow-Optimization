@@ -8,18 +8,20 @@
 #   time period configurations for both baseline (unbound) and optimized scenarios.
 #
 # Usage:
-#   julia --project=metroflow metro_framework_parallel.jl [OPTIONS]
+#   julia metro_framework_parallel.jl [--config <config_file>] [--unbound] <minutes_in_period> <start_time> <end_time>
 #
 # Options:
 #   --config PATH     Path to region configuration file (default: config/doha.toml)
-#   --start DATE      Start date in YYYY-MM-DD format
-#   --end DATE        End date in YYYY-MM-DD format
-#   --period MINUTES  Optimization period length in minutes
-#   --mode MODE       Execution mode: "all", "bound", or "unbound"
-#   --help            Show help message
+#   --unbound         Run baseline simulation without optimization (only varies scaling)
+#
+# Positional arguments:
+#   minutes_in_period  Optimization period length in minutes (must be divisible by the data interval)
+#   start_time         Horizon start, e.g. 2022-11-29T05:00:00
+#   end_time           Horizon end, e.g. 2022-11-30T04:59:00
 #
 # Output:
-#   - CSV logfiles in results_paper/ directory with simulation metrics
+#   - CSV logfiles with simulation metrics, written to the repository root and copied to results/
+#   - Queue and arc-utilization CSVs in results/queues/ and results/arcs/
 #   - Console progress updates during execution
 #
 # =============================================================================
