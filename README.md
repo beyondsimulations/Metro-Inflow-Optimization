@@ -8,7 +8,7 @@ This code accompanies the manuscript
 
 > Tobias Vlćek, Usama Dkaidik, Knut Haase, Matthes Koch, Anneke Weygandt, Lena Pagels, and Jan Pape:
 > **"Network-Wide FIFO Inflow Control for Oversaturated Urban Rail Transit: A Cumulative-Count Optimization Framework"**,
-> under review at *Transportation Research Part B: Methodological*.
+> under review at *Transportation Research Part C*.
 
 The curated result files behind the paper's tables are in `results_paper/`, and the paper's figures are in `visuals/`.
 
